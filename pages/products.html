@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - TechNest</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="../index.html">
+                <i class="fas fa-microchip"></i> TechNest
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            <i class="fas fa-shopping-cart"></i> Cart
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="admin.html">
+                            Admin
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <nav aria-label="breadcrumb" class="bg-light py-3">
+        <div class="container">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+                <li class="breadcrumb-item active">Products</li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header py-4 bg-light">
+        <div class="container">
+            <h1 class="mb-2">Our Products</h1>
+            <p class="text-muted">Browse our complete collection of premium products</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Sidebar Filters -->
+                <div class="col-lg-3 mb-4">
+                    <div class="sidebar">
+                        <h5 class="mb-4">
+                            <i class="fas fa-filter"></i> Filters
+                        </h5>
+
+                        <!-- Category Filter -->
+                        <div class="mb-4">
+                            <h6 class="fw-bold mb-3">Category</h6>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="category1">
+                                <label class="form-check-label" for="category1">
+                                    Tech
+                                </label>
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <!-- Price Filter -->
+                        <div class="mb-4">
+                            <h6 class="fw-bold mb-3">Price Range</h6>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="price" id="price1">
+                                <label class="form-check-label" for="price1">
+                                    Under $50
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="price" id="price2">
+                                <label class="form-check-label" for="price2">
+                                    $50 - $100
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="price" id="price3">
+                                <label class="form-check-label" for="price3">
+                                    $100 - $500
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="price" id="price4">
+                                <label class="form-check-label" for="price4">
+                                    Above $500
+                                </label>
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <!-- Rating Filter -->
+                        <div class="mb-4">
+                            <h6 class="fw-bold mb-3">Rating</h6>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="rating1">
+                                <label class="form-check-label" for="rating1">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </label>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-outline-secondary w-100">
+                            <i class="fas fa-redo"></i> Reset Filters
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="col-lg-9">
+                    <!-- Sorting Options -->
+                    <div class="row mb-4 align-items-center">
+                        <div class="col-md-6">
+                            <p class="mb-0 text-muted">Showing <strong>12</strong> of <strong>48</strong> products</p>
+                        </div>
+                        <div class="col-md-6 text-md-end">
+                            <label for="sortBy" class="form-label mb-0 me-2">Sort by:</label>
+                            <select id="sortBy" class="form-select d-inline-block" style="width: auto;">
+                                <option selected>Relevance</option>
+                                <option>Price: Low to High</option>
+                                <option>Price: High to Low</option>
+                                <option>Newest</option>
+                                <option>Best Sellers</option>
+                                <option>Top Rated</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Products Grid -->
+                    <div class="row g-4">
+                        <!-- Product 1 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="../assets/images/headphones.jpg" class="card-img-top product-image" alt="Product">
+                                    <div class="overlay">
+                                        <a href="product-details.html?id=1" class="btn btn-primary btn-sm">View Details</a>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Premium Headphones</h5>
+                                    <p class="card-text text-muted small">High-quality audio equipment</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="h6 mb-0 text-primary">$99.99</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="../assets/images/wireless speaker.jpg" class="card-img-top product-image" alt="Product">
+                                    <div class="overlay">
+                                        <a href="product-details.html?id=2" class="btn btn-primary btn-sm">View Details</a>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Wireless Speaker</h5>
+                                    <p class="card-text text-muted small">Portable Bluetooth speaker</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="h6 mb-0 text-primary">$49.99</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="../assets/images/smart watch.jpg" class="card-img-top product-image" alt="Product">
+                                    <div class="overlay">
+                                        <a href="product-details.html?id=3" class="btn btn-primary btn-sm">View Details</a>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Smart Watch</h5>
+                                    <p class="card-text text-muted small">Fitness tracking smartwatch</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="h6 mb-0 text-primary">$199.99</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 4 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" class="card-img-top product-image" alt="Product">
+                                    <div class="overlay">
+                                        <a href="product-details.html?id=4" class="btn btn-primary btn-sm">View Details</a>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Professional Camera</h5>
+                                    <p class="card-text text-muted small">Professional digital camera</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="h6 mb-0 text-primary">$599.99</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 5 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=80" class="card-img-top product-image" alt="Product">
+                                    <div class="overlay">
+                                        <a href="product-details.html?id=5" class="btn btn-primary btn-sm">View Details</a>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Tablet Pro</h5>
+                                    <p class="card-text text-muted small">10-inch high-res tablet</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="h6 mb-0 text-primary">$399.99</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 6 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80" class="card-img-top product-image" alt="Product">
+                                    <div class="overlay">
+                                        <a href="product-details.html?id=6" class="btn btn-primary btn-sm">View Details</a>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Gaming Laptop</h5>
+                                    <p class="card-text text-muted small">High-performance gaming laptop</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="h6 mb-0 text-primary">$999.99</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 7 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f?auto=format&fit=crop&w=800&q=80" class="card-img-top product-image" alt="Product">
+                                    <div class="overlay">
+                                        <a href="product-details.html?id=7" class="btn btn-primary btn-sm">View Details</a>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Mechanical Keyboard</h5>
+                                    <p class="card-text text-muted small">RGB Mechanical keyboard</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="h6 mb-0 text-primary">$149.99</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 8 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=800&q=80" class="card-img-top product-image" alt="Product">
+                                    <div class="overlay">
+                                        <a href="product-details.html?id=8" class="btn btn-primary btn-sm">View Details</a>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Gaming Mouse</h5>
+                                    <p class="card-text text-muted small">High-precision gaming mouse</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="h6 mb-0 text-primary">$79.99</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 9 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=800&q=80" class="card-img-top product-image" alt="Product">
+                                    <div class="overlay">
+                                        <a href="product-details.html?id=9" class="btn btn-primary btn-sm">View Details</a>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">4K Monitor</h5>
+                                    <p class="card-text text-muted small">27-inch 4K display</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="h6 mb-0 text-primary">$379.99</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 10 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="../assets/images/4k webcam.jpg" class="card-img-top product-image" alt="Product">
+                                    <div class="overlay">
+                                        <a href="product-details.html?id=10" class="btn btn-primary btn-sm">View Details</a>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">4K Webcam</h5>
+                                    <p class="card-text text-muted small">Crystal clear video streaming</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="h6 mb-0 text-primary">$119.99</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 11 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="../assets/images/fast charger.jpg" class="card-img-top product-image" alt="Product">
+                                    <div class="overlay">
+                                        <a href="product-details.html?id=11" class="btn btn-primary btn-sm">View Details</a>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Fast Charger</h5>
+                                    <p class="card-text text-muted small">65W multi-port charger</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="h6 mb-0 text-primary">$39.99</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 12 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 product-card">
+                                <div class="product-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" class="card-img-top product-image" alt="Product">
+                                    <div class="overlay">
+                                        <a href="product-details.html?id=12" class="btn btn-primary btn-sm">View Details</a>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Tech Backpack</h5>
+                                    <p class="card-text text-muted small">Water-resistant laptop backpack</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <span class="h6 mb-0 text-primary">$89.99</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <nav aria-label="Page navigation" class="mt-5">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item disabled">
+                                <a class="page-link" href="#" tabindex="-1">Previous</a>
+                            </li>
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item"><a class="page-link" href="#">4</a></li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">Next</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3"><i class="fas fa-microchip me-2"></i>TechNest</h6>
+                    <p class="small">Your trusted online shopping destination for quality products.</p>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="../index.html" class="text-decoration-none text-white-50">Home</a></li>
+                        <li><a href="products.html" class="text-decoration-none text-white-50">Products</a></li>
+                        <li><a href="cart.html" class="text-decoration-none text-white-50">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Customer Service</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-decoration-none text-white-50">Contact Us</a></li>
+                        <li><a href="#" class="text-decoration-none text-white-50">Shipping Info</a></li>
+                        <li><a href="#" class="text-decoration-none text-white-50">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Follow Us</h6>
+                    <div class="social-links">
+                        <a href="#" class="text-white-50 me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white-50 me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white-50 me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white-50"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-white-50 my-4">
+            <div class="text-center small">
+                <p>&copy; 2026 TechNest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+

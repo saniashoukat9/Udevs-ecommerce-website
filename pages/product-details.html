@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - TechNest</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="../index.html">
+                <i class="fas fa-microchip"></i> TechNest
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            <i class="fas fa-shopping-cart"></i>cart 
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="admin.html">
+                            Admin
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <nav aria-label="breadcrumb" class="bg-light py-3">
+        <div class="container">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+                <li class="breadcrumb-item"><a href="products.html">Products</a></li>
+                <li class="breadcrumb-item active">Product Details</li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Product Images -->
+                <div class="col-lg-5 mb-4">
+                    <div class="card border-0">
+                        <div class="product-main-image mb-3">
+                            <img src="../assets/images/hero.jpg" alt="Product" class="img-fluid w-100" style="height: auto; object-fit: cover; border-radius: 8px;">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Information -->
+                <div class="col-lg-7">
+                    <h1 class="mb-2">Premium Headphones</h1>
+
+                    <!-- Price -->
+                    <div class="mb-4">
+                        <h2 class="text-primary d-inline-block me-3">$99.99</h2>
+                    </div>
+
+                    <!-- Product Description -->
+                    <div class="mb-4">
+                        <h5 class="mb-3">Description</h5>
+                        <p class="text-muted">
+                            Experience premium sound quality with our advanced headphones. Featuring noise cancellation technology, 
+                            extended battery life, and premium comfort design for all-day wear. Perfect for music lovers and professionals.
+                        </p>
+                    </div>
+
+                    <!-- Key Features -->
+                    <div class="mb-4">
+                        <h5 class="mb-3">Key Features</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Active Noise Cancellation</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>40-hour Battery Life</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Wireless Connectivity</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Premium Build Quality</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Comfortable Fit</li>
+                        </ul>
+                    </div>
+
+                    <!-- Product Options -->
+                    <div class="mb-4">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="color" class="form-label fw-bold">Color</label>
+                                <select class="form-select" id="color">
+                                    <option selected>Black</option>
+                                    <option>Silver</option>
+                                    <option>Gold</option>
+                                    <option>Blue</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="warranty" class="form-label fw-bold">Warranty</label>
+                                <select class="form-select" id="warranty">
+                                    <option selected>1 Year Standard</option>
+                                    <option>2 Year Extended</option>
+                                    <option>3 Year Protection Plan</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quantity and Actions -->
+                    <div class="mb-4">
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <label for="quantity" class="form-label fw-bold">Quantity</label>
+                                <div class="input-group">
+                                    <button class="btn btn-outline-secondary" type="button">
+                                        <i class="fas fa-minus"></i>
+                                    </button>
+                                    <input type="number" class="form-control text-center" value="1" id="quantity">
+                                    <button class="btn btn-outline-secondary" type="button">
+                                        <i class="fas fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="mb-4">
+                        <button class="btn btn-primary btn-lg me-2" style="width: 48%;">
+                            <i class="fas fa-shopping-cart me-2"></i> Add to Cart
+                        </button>
+                        <button class="btn btn-outline-danger btn-lg" style="width: 48%;">
+                            <i class="fas fa-heart"></i> Wishlist
+                        </button>
+                    </div>
+
+                    <!-- Shipping Info -->
+                    <div class="alert alert-info mb-4">
+                        <h6 class="mb-2"><i class="fas fa-truck me-2"></i>Free Shipping</h6>
+                        <p class="mb-0 small">Free shipping on orders over $50. Estimated delivery: 5-7 business days.</p>
+                    </div>
+
+                    <!-- Additional Info -->
+                    <div class="row">
+                        <div class="col-md-4 text-center mb-3">
+                            <i class="fas fa-shield-alt fa-2x text-primary mb-2 d-block"></i>
+                            <h6>Secure Payment</h6>
+                            <small class="text-muted">Safe & Secure</small>
+                        </div>
+                        <div class="col-md-4 text-center mb-3">
+                            <i class="fas fa-redo fa-2x text-primary mb-2 d-block"></i>
+                            <h6>Easy Returns</h6>
+                            <small class="text-muted">30-day guarantee</small>
+                        </div>
+                        <div class="col-md-4 text-center mb-3">
+                            <i class="fas fa-headset fa-2x text-primary mb-2 d-block"></i>
+                            <h6>24/7 Support</h6>
+                            <small class="text-muted">Customer service</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Reviews Section -->
+    <section class="py-5">
+        <div class="container">
+            <h3 class="mb-4">Customer Reviews</h3>
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Rating Summary</h5>
+                            <div class="mb-3">
+                                <h3 class="text-primary">4.5 / 5</h3>
+                                <div class="stars mb-2">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star-half-alt text-warning"></i>
+                                </div>
+
+                            </div>
+                            <hr>
+                            <div class="mb-2">
+                                <small class="text-muted d-block mb-1">5 <i class="fas fa-star text-warning"></i></small>
+                                <div class="progress" style="height: 5px;">
+                                    <div class="progress-bar" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <div class="mb-2">
+                                <small class="text-muted d-block mb-1">4 <i class="fas fa-star text-warning"></i></small>
+                                <div class="progress" style="height: 5px;">
+                                    <div class="progress-bar" style="width: 20%"></div>
+                                </div>
+                            </div>
+                            <div class="mb-2">
+                                <small class="text-muted d-block mb-1">3 <i class="fas fa-star text-warning"></i></small>
+                                <div class="progress" style="height: 5px;">
+                                    <div class="progress-bar" style="width: 7%"></div>
+                                </div>
+                            </div>
+                            <div class="mb-2">
+                                <small class="text-muted d-block mb-1">2 <i class="fas fa-star text-warning"></i></small>
+                                <div class="progress" style="height: 5px;">
+                                    <div class="progress-bar" style="width: 2%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <small class="text-muted d-block mb-1">1 <i class="fas fa-star text-warning"></i></small>
+                                <div class="progress" style="height: 5px;">
+                                    <div class="progress-bar" style="width: 1%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-8">
+                    <!-- Review 1 -->
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between mb-2">
+                                <h6 class="mb-0">John Doe</h6>
+                                <small class="text-muted">2 days ago</small>
+                            </div>
+                            <div class="stars mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="mb-0">Excellent headphones! Great sound quality and very comfortable to wear. Highly recommended!</p>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between mb-2">
+                                <h6 class="mb-0">Jane Smith</h6>
+                                <small class="text-muted">1 week ago</small>
+                            </div>
+                            <div class="stars mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half-alt text-warning"></i>
+                            </div>
+                            <p class="mb-0">Very good product, battery lasts long. Only minor issue with the case quality.</p>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between mb-2">
+                                <h6 class="mb-0">Mike Johnson</h6>
+                                <small class="text-muted">2 weeks ago</small>
+                            </div>
+                            <div class="stars mb-2">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="mb-0">Perfect! Everything I expected. Fast shipping and excellent customer service.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3"><i class="fas fa-microchip me-2"></i>TechNest</h6>
+                    <p class="small">Your trusted online shopping destination for quality products.</p>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="../index.html" class="text-decoration-none text-white-50">Home</a></li>
+                        <li><a href="products.html" class="text-decoration-none text-white-50">Products</a></li>
+                        <li><a href="cart.html" class="text-decoration-none text-white-50">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Customer Service</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-decoration-none text-white-50">Contact Us</a></li>
+                        <li><a href="#" class="text-decoration-none text-white-50">Shipping Info</a></li>
+                        <li><a href="#" class="text-decoration-none text-white-50">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Follow Us</h6>
+                    <div class="social-links">
+                        <a href="#" class="text-white-50 me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white-50 me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white-50 me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white-50"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-white-50 my-4">
+            <div class="text-center small">
+                <p>&copy; 2026 TechNest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
