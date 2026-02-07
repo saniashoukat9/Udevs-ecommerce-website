@@ -1,6 +1,6 @@
 # Project Overview
 
-TechNest is a modern, responsive e-commerce front-end focused on tech products. It includes a homepage, product listing, product details, cart, login/signup, and an admin dashboard, all styled with Bootstrap and custom CSS.
+TechNest is a modern, responsive e-commerce website focused on tech products. It includes a homepage, product listing, product details, cart, login/signup, and an admin dashboard, all styled with Bootstrap and custom CSS.
 
 ## Website Working
 - Home page shows featured tech products and four tech categories with quick navigation.
